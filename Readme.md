@@ -2953,3 +2953,7 @@ To all contributors, bug bounty hunters, and the security community who make thi
 **Made with ❤️ by the Bug Bounty Community**
 
 </div>
+
+### TLS and Vulnerability MCP
+
+- [SSL Labs TLS Engine MCP](https://www.mcpstamp.com/free-servers/ssllabs-tls-engine-info-mcp/) - Free zero-auth MCP server for checking TLS grades, supported ciphers, and SSL Labs engine details during web recon.
