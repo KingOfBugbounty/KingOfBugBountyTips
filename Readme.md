@@ -1620,6 +1620,8 @@ cat urls.txt | httpx -silent | katana -d 3 -silent | grep -oE "eyJ[A-Za-z0-9_-]*
 ```
 
 ### API Key Leakage
+
+> Credential leak lookup: [Dark Radar](https://investigation.darkradar.com/investigate) checks whether a target domain, email or username appears in infostealer logs (free, no key; [API](https://darkradar.com/docs/free-api)).
 ```bash
 cat urls.txt | httpx -silent | katana -d 3 -silent | grep -oiE "(api[_-]?key|apikey|api_secret)[=:]['\"]?[a-zA-Z0-9]{16,}['\"]?" | anew api_keys.txt
 ```
