@@ -819,6 +819,9 @@ curl -s "https://otx.alienvault.com/api/v1/indicators/domain/target.com/passive_
 
 # ☠️ URLScan.io
 curl -s "https://urlscan.io/api/v1/search/?q=domain:target.com" | jq -r '.results[].page.domain' 2>/dev/null | sort -u | anew subs.txt
+
+# ☠️ VantaPrism (subdomains seen in infostealer logs, free, no key)
+curl -s "https://api.vantaprism.io/v1/osint/domain?value=target.com" | jq -r '.data.subdomains[]?' | sort -u | anew subs.txt
 ```
 
 ### 💀 GitHub Subdomain Scraping
